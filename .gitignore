@@ -1,0 +1,40 @@
+# ==========================================
+# 1. Java Compiled Files
+# ==========================================
+*.class
+*.log
+
+# Mengabaikan semua file arsip/paket
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.rar
+
+# PENGECUALIAN: 
+# Mengizinkan file .jar yang berada di dalam folder lib/ (untuk mysql-connector)
+!**/lib/*.jar
+
+# ==========================================
+# 2. NetBeans IDE
+# ==========================================
+# Mengabaikan folder hasil build/compile NetBeans di semua sub-folder
+**/build/
+**/dist/
+
+# Mengabaikan pengaturan spesifik komputer lokal
+**/nbproject/private/
+
+# ==========================================
+# 3. VS Code & IDE Lainnya
+# ==========================================
+.vscode/
+.idea/
+*.iml
+
+# ==========================================
+# 4. OS Generated Files (Windows & Mac)
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
